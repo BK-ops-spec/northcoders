@@ -237,3 +237,106 @@ P:
 ```
 not 3
 ```
+
+Results:
+>>> a = 12
+... b = 5
+... c = 0.6
+... d = 17.1
+... 
+>>> a * b
+60
+>>> type(a * b)
+<class 'int'>
+>>> b * c
+3.0
+>>> type(b * c)
+<class 'float'>
+>>> b + c
+5.6
+>>> type(b + c)
+<class 'float'>
+>>> d - a
+5.100000000000001
+>>> type(d - a)
+<class 'float'>
+>>> a % b
+2
+>>> type(a % b)
+<class 'int'>
+>>> a % 5.0
+2.0
+>>> type(a % b)
+<class 'int'>
+>>> a % 5.0
+2.0
+>>> type(a % 5.0)
+<class 'float'>
+>>> b**2
+25
+>>> type(b**2)
+<class 'int'>
+>>> a + b
+17
+>>> type(a + b)
+<class 'int'>
+>>> b / a
+0.4166666666666667
+>>> type(a + b)
+<class 'int'>
+>>> b / a
+0.4166666666666667
+>>> type(b / a)
+<class 'float'>
+>>> a // b
+2
+>>> type(a // b)
+<class 'int'>
+>>> len('northcoders') + b
+16
+>>> type(len('northcoders') + b)
+<class 'int'>
+>>> tutor = 'david john bartlett'
+>>> title = 'Mr'
+>>> job_title = 'Senior Tutor'
+>>> shouty_name = tutor.upper()
+>>> shouty_name
+'DAVID JOHN BARTLETT'
+>>> low_key_title = title.lower()
+>>> low_key_title
+'mr'
+>>> low_key_job_title = job_title.lower()
+>>> low_key_job_title
+'senior tutor'
+>>> low_key_full_honours = low_key_title + ' ' + tutor + ' ' + low_key_job_title
+>>> low_key_full_honours
+'mr david john bartlett senior tutor'
+>>> first_name = tutor[:5]
+>>> first_name
+'david'
+>>> surname = tutor[11:]
+>>> surname
+'bartlett'
+>>> middle_name = tutor[6:10]
+>>> middle_name
+'john'
+>>> full_honours = title + ' ' + totor.title() ', ' + job_title
+  File "<python-input-46>", line 1
+    full_honours = title + ' ' + totor.title() ', ' + job_title
+                                               ^^^^
+SyntaxError: invalid syntax
+>>> full_honours = title + ' ' + totor.title() ' ' + job_title
+  File "<python-input-47>", line 1
+    full_honours = title + ' ' + totor.title() ' ' + job_title
+                                               ^^^
+SyntaxError: invalid syntax
+>>> full_honours = title + ' ' + totor.title() ' , ' + job_title
+  File "<python-input-48>", line 1
+    full_honours = title + ' ' + totor.title() ' , ' + job_title
+                                               ^^^^^
+SyntaxError: invalid syntax
+>>> full_honours = title + ' ' + tutor.title() + ', ' + job_title
+>>> full_honours
+'Mr David John Bartlett, Senior Tutor'
+>>> 
+[3]+  Stopped                    python3
