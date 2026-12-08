@@ -1,0 +1,13 @@
+ > ~/northcoders/.gitignore <<'EOF'
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+.DS_Store
+*.log
+.env
+.env.*
+*.pem
+*.key
+EOF
