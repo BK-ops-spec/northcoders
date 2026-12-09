@@ -7,13 +7,8 @@ from test_api.checks import run_test, format_err_msg, skip_test
 # DO NOT CHANGE CODE ABOVE THIS LINE
 
 def is_suspicious(crew_mates):
-    """
-    This function will find take a list of crew_mates and return a True when the list contains the string "imposter" and False if not.
-
-    Use the built-in any function to find out if any of the crew_mates are the string imposter.
-
-    Pay attention to the behaviour of any with its arguments - comprehensions may be useful here.
-    """
+    """Return True if any crew mate is exactly "imposter"."""
+    return any(crew_mate == "imposter" for crew_mate in crew_mates)
 
     pass
 
@@ -32,7 +27,7 @@ def test_is_not_suspicious():
         format_err_msg(False, is_suspicious(test_group))
 
 
-@skip_test
+@run_test
 def test_is_suspicious():
     assert is_suspicious(["imposter"]) is True, \
         format_err_msg(True, is_suspicious(["imposter"]))
