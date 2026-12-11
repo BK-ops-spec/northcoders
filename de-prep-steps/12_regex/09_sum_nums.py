@@ -13,18 +13,10 @@ from test_api.checks import run_test, skip_test, format_err_msg
 # For the function, delete the `pass` keyword and write code that makes the
 #  tests pass
 
+import re
 
 def sum_nums(text):
-    """
-    This function should take a string as an argument, and return a sum of
-    all the numbers found within.
-
-    Consecutive digits should be taken as numbers: i.e. "24" = 24, not 6
-
-    If there are no numbers, you should return 0
-    """
-    pass
-
+    return sum(int(number) for number in re.findall(r"\d+", text))
 
 @run_test
 def test_sum_nums_totals_all_numbers_in_string():

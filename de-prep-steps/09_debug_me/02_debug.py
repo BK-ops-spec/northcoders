@@ -7,8 +7,6 @@ from test_api.checks import run_test, skip_test, format_err_msg
 # DO NOT CHANGE CODE ABOVE THIS LINE
 
 
-# Fix the function below to pass the test!
-
 def access_dictionary(mentor):
     favourite_show = {
         "Alex": "Spelling with cbeebies",
@@ -17,8 +15,7 @@ def access_dictionary(mentor):
         "Kyle": "Battlestar galactica",
         "Chon": "Rick and Morty"
     }
-    return favourite_show.mentor
-
+    return favourite_show[mentor]
 
 @run_test
 def test_accesses_correct_value():
