@@ -6,14 +6,9 @@ sys.path.append(os.getcwd())
 from test_api.checks import run_test, skip_test, format_err_msg, NORMAL_RED, DEFAULT
 
 # DO NOT CHANGE CODE ABOVE THIS LINE
-
 # Task 1
 def create_set(numbers):
-    """
-    This function should take a list of numbers and convert it to a set
-    """
-    pass
-
+    return set(numbers)
 
 @run_test
 def test_create_set():
@@ -29,17 +24,16 @@ def test_create_set():
     assert create_set([1, 1, 2, 3, 3]) == {1, 2, 3}, \
         format_err_msg({1, 2, 3}, create_set([1, 1, 2, 3, 3]))
 
-
 # Task 2
 def is_in_set(my_set, element):
     """
     This function should take a set and an element and return True if the set
     contains the element and False otherwise
     """
-    pass
+    return element in my_set
 
 
-@skip_test
+@run_test
 def test_is_in_set():
     assert is_in_set({5, 2, 3, 4}, 1) is False, \
         format_err_msg(False, is_in_set({5, 2, 3, 4}, 1))
@@ -54,10 +48,12 @@ def remove_set_element(my_set):
     This function should take a set, remove any one element from it and return
     the removed element
     """
-    pass
+    element = my_set.pop()
+    return element
 
 
-@skip_test
+
+@run_test
 def test_remove_set_element():
     test_set = {1, 2, 3, 4, 5}
     removed_element = remove_set_element(test_set)
@@ -72,14 +68,11 @@ def test_remove_set_element():
 
 # Task 4
 def discard_set_element(my_set, value):
-    """
-    This function should take a set and a value. It should remove the
-    specified value from the set and return the original set.
-    """
-    pass
+    my_set.discard(value)
+    return my_set
 
 
-@skip_test
+@run_test
 def test_discard_set_element():
     assert discard_set_element(
         {"help", "fix", "my", "code"}, "help") == {"fix", "my", "code"}, \
@@ -97,10 +90,10 @@ def copy_set(my_set):
     """
     This function should take a set and return a *new copy* of that set
     """
-    pass
+    return my_set.copy()
 
 
-@skip_test
+@run_test
 def test_copy_set():
     assert copy_set({1, 2, 3}) == {1, 2, 3}, \
         format_err_msg({1, 2, 3}, copy_set({1, 2, 3}))
